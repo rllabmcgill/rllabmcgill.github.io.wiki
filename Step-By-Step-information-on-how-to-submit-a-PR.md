@@ -1,4 +1,4 @@
-Suppose you want to add/update your information in `students.yml` file. You can do it directly from Github website.
+Suppose you want to add/update your information in [`_data/students.yml`](_data/students.yml) file. You can do it directly from Github website.
 
 ## Step 1
 
