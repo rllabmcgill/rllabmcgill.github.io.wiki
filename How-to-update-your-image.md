@@ -52,3 +52,12 @@ Now it is time to submit your Pull Request! In your fork, you should see a "Cont
 
 ![Screen Shot 2021-11-25 at 4 41 29 PM](https://user-images.githubusercontent.com/5122822/143502051-fcd5f3e5-6fb6-4da2-99b3-b56a4d7acbc2.png)
 
+You should see a Pull Request page like this:
+ ![Screen Shot 2021-11-21 at 2 46 01 PM](https://user-images.githubusercontent.com/5122822/142777290-809c5bea-aa63-4738-be60-d471fed33a3d.png)
+
+- Add a note in the field (could be same as before) and click on "Create pull request" to submit your change for review
+ ![Screen Shot 2021-11-21 at 2 46 27 PM](https://user-images.githubusercontent.com/5122822/142777307-2aa21f79-1c32-4693-a544-ca90b2677961.png)
+
+## Step 7
+
+After this step, we will receive the Pull Request in this page: https://github.com/rllabmcgill/new_website/pulls . As soon as someone in the moderation team accepts the PR, it will be reflected in the website.
